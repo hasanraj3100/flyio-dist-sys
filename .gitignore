@@ -1,0 +1,18 @@
+# Maelstrom test harness (downloaded, not our code)
+/maelstrom/
+maelstrom.tar.bz2
+
+# Maelstrom test results
+store/
+
+# Compiled binaries
+main
+*.exe
+*.test
+*.out
+
+# Editor / OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
