@@ -12,3 +12,4 @@ The code might not be the best, but I'm doing it just for fun.
 
 - Echo
 - Unique IDs
+- Broadcast (3a, 3b)
